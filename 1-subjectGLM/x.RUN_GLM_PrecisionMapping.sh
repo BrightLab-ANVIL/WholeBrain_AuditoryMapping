@@ -208,7 +208,7 @@ then
     if [ ${run_num} == "4" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat2345_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_4runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_REML_ICA_4runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} ${input_file5} ${motion_file5} ${motion_deriv_file5} \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3} \
       ${rejComp_file4} ${num_ica4} ${rejComp_file5} ${num_ica5} ${vol1} ${CO2_file}
@@ -216,13 +216,13 @@ then
     elif [ ${run_num} == "3" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat234_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_3runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${input_file4} ${motion_file4} ${motion_deriv_file4} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_REML_ICA_3runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${input_file4} ${motion_file4} ${motion_deriv_file4} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3} ${rejComp_file4} ${num_ica4}  ${vol1} ${vol2} ${vol3} ${CO2_file} 
     
     elif [ ${run_num} == "2" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat23_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_2runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_REML_ICA_2runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3}  ${vol1} ${CO2_file}
     fi
 
@@ -234,7 +234,7 @@ then
     if [ ${run_num} == "5" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concatAll_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_5runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_REML_ICA_5runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} ${input_file5} ${motion_file5} ${motion_deriv_file5} \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} ${rejComp_file1} ${num_ica1} ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3} \
       ${rejComp_file4} ${num_ica4} ${rejComp_file5} ${num_ica5} \
@@ -243,7 +243,7 @@ then
     elif [ ${run_num} == "4" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat1234_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_4runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_REML_ICA_4runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} ${rejComp_file1} ${num_ica1} ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3} \
       ${rejComp_file4} ${num_ica4} ${vol1} ${CO2_file}
@@ -251,13 +251,13 @@ then
     elif [ ${run_num} == "3" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat123_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_3runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_REML_ICA_3runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${rejComp_file1} ${num_ica1} ${rejComp_file2} ${num_ica2} ${rejComp_file3} ${num_ica3} ${vol1} ${vol2} ${vol3} ${CO2_file} 
       
     elif [ ${run_num} == "2" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat12_dm_${run_num}runs.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_2runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_REML_ICA_2runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${rejComp_file1} ${num_ica1} ${rejComp_file2} ${num_ica2} ${vol1} ${CO2_file}
 
     elif [ ${run_num} == "1" ]; then
@@ -265,7 +265,7 @@ then
       CO2_file=${parent_dir}/phys_outputs/${subject}_${ses}_${task}_${run}_CO2_HRFconv_trimmed.txt
       task1_file=${parent_dir}/task_regressors_Pilot2/task_regressors_v2/ShoulderPilotScaledDemean_HRFconv_AuditoryOnly.txt
 
-      ./x.GLM_REML_ICA_ShoulderPilot_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${rejComp_file1} ${num_ica1} ${sub_ID} ${output_dir} ${mask} ${task1_file}
+      ./x.GLM_REML_ICA_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${rejComp_file1} ${num_ica1} ${sub_ID} ${output_dir} ${mask} ${task1_file}
     fi  
   fi
 
@@ -318,20 +318,20 @@ then
     if [ ${run_num} == "4" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat2345_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_4runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_SE_4runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} ${input_file5} ${motion_file5} ${motion_deriv_file5}  \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} ${vol1} ${CO2_file}
 
     elif [ ${run_num} == "3" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat234_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_3runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${input_file4} ${motion_file4} ${motion_deriv_file4}  ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_SE_3runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${input_file4} ${motion_file4} ${motion_deriv_file4}  ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${vol1} ${vol2} ${vol3} ${CO2_file} 
     
     elif [ ${run_num} == "2" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat23_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_2runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_SE_2runs.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${vol1} ${CO2_file}
 
     elif [ ${run_num} == "1" ]; then
@@ -339,10 +339,10 @@ then
       task1_file=${parent_dir}/task_regressors_Pilot2/task_regressors_v2/ShoulderPilotScaledDemean_HRFconv_AuditoryOnly.txt
       if [ ${session} == "ses-01" ]; then
         CO2_file=${parent_dir}/phys_outputs/${subject}_${session}_${task}_run1_CO2_HRFconv_trimmed.txt
-        ./x.GLM_SE_ShoulderPilot_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
+        ./x.GLM_SE_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
       else
         CO2_file=${parent_dir}/phys_outputs/${subject}_${session}_${task}_run1_CO2_HRFconv_trimmed.txt
-        ./x.GLM_SE_ShoulderPilot_1run.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
+        ./x.GLM_SE_1run.sh ${input_file2} ${motion_file2} ${motion_deriv_file2} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
       fi
 
     fi
@@ -356,7 +356,7 @@ then
     if [ ${run_num} == "5" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concatAll_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_5runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_SE_5runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} ${input_file5} ${motion_file5} ${motion_deriv_file5} \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${vol1} ${vol2} ${CO2_file}
@@ -364,20 +364,20 @@ then
     elif [ ${run_num} == "4" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat1234_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_4runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
+      ./x.GLM_SE_4runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} \
       ${input_file4} ${motion_file4} ${motion_deriv_file4} \
       ${stim_file} ${sub_ID} ${output_dir} ${mask} ${vol1} ${CO2_file}
 
     elif [ ${run_num} == "3" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat123_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_3runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_SE_3runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${input_file3} ${motion_file3} ${motion_deriv_file3} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${vol1} ${vol2} ${vol3} ${CO2_file} 
     
     elif [ ${run_num} == "2" ]; then
       CO2_file=${parent_dir}/phys_outputs/${subject}_CO2_HRFconv_trimmed_concat12_dm_${run_num}runs.txt
 
-      ./x.GLM_SE_ShoulderPilot_2runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
+      ./x.GLM_SE_2runs.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${input_file2} ${motion_file2} ${motion_deriv_file2} ${stim_file} ${sub_ID} ${output_dir} ${mask} \
       ${vol1} ${CO2_file}
 
     elif [ ${run_num} == "1" ]; then
@@ -389,7 +389,7 @@ then
       fi
       task1_file=${parent_dir}/task_regressors_Pilot2/task_regressors_v2/ShoulderPilotScaledDemean_HRFconv_AuditoryOnly.txt
 
-      ./x.GLM_SE_ShoulderPilot_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
+      ./x.GLM_SE_1run.sh ${input_file1} ${motion_file1} ${motion_deriv_file1} ${CO2_file} ${sub_ID} ${output_dir} ${mask} ${task1_file}
     fi
   fi
 fi
