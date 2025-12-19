@@ -1,3 +1,5 @@
+#!/bin/sh
+
 parent_dir="" 
 version="v2"
 
