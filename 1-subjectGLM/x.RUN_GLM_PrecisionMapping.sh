@@ -4,7 +4,7 @@ parent_dir=""
 run_num=1
 ses_num=1 # Number of sessions used for GLM
 version="concat_sm" 
-mod=SE #Choose between the following modles: ICA, SE
+mod=SE #Choose between the following models: ICA, SE
 
 #######################################
 # Choose analysis options below (1=run)
