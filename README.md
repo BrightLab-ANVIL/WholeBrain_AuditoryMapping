@@ -7,7 +7,9 @@ Analysis code to accompany Whole-Brain Auditory Mapping paper
 
 - demo_external_regressors_motion_task_models.json: Tedana automatic classification decision tree (included as part of tedana v24.0.2)
 
-- x.RUN_GLM_PrecisionMapping: Example script to run the functions below
+- x.RUN_GLM and x.RUN_GLM_PrecisionMapping: Example scripts to run the functions below.
+
+    **Note**: x.RUN_GLM is a simplified script used for Session 1 data and x.RUN_GLM_PrecisionMapping can be used for data collected in the precision mapping session (Session 2)
   - x.PreProc_RejectedICA_edit.sh: Function to prepare the rejected ICA components considering task-correlation and with orthogonalization
 
   - x.GLM_REML_ICA_{X}runs.sh: Function to run subject-level GLM including motion, motion derivatives, CO2, task regressor, and rejected ICA components for X concatenated runs
