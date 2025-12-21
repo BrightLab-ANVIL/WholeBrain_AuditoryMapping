@@ -18,4 +18,12 @@ Analysis code to accompany Whole-Brain Auditory Mapping paper
 
 ## 2. Group-level Analysis
 
+**Whole-Brain Analysis**
+- x.3dMEMA_1samp.sh: script to perform group-level modeling for whole-brain analysis
+
+- x.Cluster.sh: script to perform cluster-level inference testing
+
+**Region-Specific Analysis**
+- x.RegionSpecific_Analysis.sh: script to perform group-level modeling for region-specific analysis
+  
 ## 3. Precision Mapping Analysis
