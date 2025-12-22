@@ -19,11 +19,15 @@ Analysis code to accompany Whole-Brain Auditory Mapping paper
 ## 2. Group-level Analysis
 
 **Whole-Brain Analysis**
-- x.3dMEMA_1samp.sh: script to perform group-level modeling for whole-brain analysis
+- x.3dMEMA_1samp.sh: Example script to perform group-level modeling for whole-brain analysis
 
-- x.Cluster.sh: script to perform cluster-level inference testing
+- x.Cluster.sh: Example script to perform cluster-level inference testing
 
 **Region-Specific Analysis**
-- x.RegionSpecific_Analysis.sh: script to perform group-level modeling for region-specific analysis
+- x.RegionSpecific_Analysis.sh: Example script to perform group-level modeling for region-specific analysis
   
 ## 3. Precision Mapping Analysis
+
+- x.PrecisionMapping_Analyses.sh: Example script to run to perform whole-brain and region-specific analysis on precision mapping data
+     - **Whole-Brain Analysis**: Uses x.Subject_SigActivation.sh script to find voxels of significant positive activation with False Discovery Rate (FDR) correction
+     - **Region-Specific Analysis**: Uses DO_TopPer option to find voxels above a specified threshold (e.g. top 5% voxels) based on t-statistic value
